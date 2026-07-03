@@ -1,0 +1,8 @@
+# Local data files (raw sports data lives in Databricks Volumes, not git)
+data/
+*.parquet
+*.csv
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
