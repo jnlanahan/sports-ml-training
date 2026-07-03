@@ -48,7 +48,10 @@ RETRO.md       ← one-liners on the teaching PROCESS (feeds back into this skil
 lessons/<module>/<lesson>/lesson.md   ← self-contained lesson writeups
 ```
 
-Plus topic-specific dirs (e.g., `notebooks/` for Databricks synced via Git folders).
+Plus topic-specific dirs (e.g., `notebooks/` for Databricks synced via Git folders),
+and **copy `skills/trainer/` into the new repo** (adapting the student profile and
+domain examples) — CLAUDE.md carries the unbreakable rules, the trainer skill
+carries the teaching craft (lesson arc, quiz style, verification procedure).
 
 ## Step 4 — Install the session protocol in CLAUDE.md
 

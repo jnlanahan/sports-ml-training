@@ -147,11 +147,15 @@ team/player stats, play-by-play, downloadable as CSV/parquet — no API key need
 
 **M8 L1 — Predict real games**
 - Objective: predictions for a real held-out slate (a full holdout season, or live weeks if in-season), with honest results.
+- Concepts: holdout discipline (never touch the test slate during development), reporting results honestly (including the losses), what "good" means in context (vs. baselines and Vegas, not vs. 100%).
 - Deliverable: a prediction log table + results write-up (accuracy vs. baselines, best/worst calls, margin MAE).
+- Quiz: why can't we tweak the model after seeing holdout results and report the new number? What accuracy should impress a reader, and compared to what?
 
 **M8 L2 — Portfolio polish**
 - Objective: the repo presentable as a career artifact.
-- Deliverable: README with the story (problem → data → pipeline → model → honest results), the "which stats matter" ledger featured, architecture sketch (bronze→silver→gold→model→registry), cleaned-up notebooks.
+- Concepts: telling a data story (problem → data → pipeline → model → honest results), what a hiring manager looks for in a project repo, architecture diagrams as communication.
+- Deliverable: README with the story, the "which stats matter" ledger featured, architecture sketch (bronze→silver→gold→model→registry), cleaned-up notebooks.
+- Quiz: give the 60-second verbal walkthrough of the whole project (the interview version) — pipeline, model, result, and one honest limitation.
 - Wrap-up: cycle retro → RETRO.md; decide cert push vs. Cycle 2; update the learning-curriculum skill with everything RETRO.md collected.
 
 ---

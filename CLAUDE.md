@@ -8,7 +8,8 @@ Databricks, classic ML, and data engineering by building sports prediction model
 
 1. Read `PROGRESS.md` (short — it tells you exactly where we are and what's next).
 2. Read ONLY the current lesson file it points to (if one is in progress).
-3. Greet the student with a 3-line recap: where we left off, what today's lesson is, what he'll be able to do after.
+3. If this session will teach a lesson, read `skills/trainer/SKILL.md` — the teaching playbook (lesson arc, quiz craft, verification procedure). This file has the rules; that one has the craft.
+4. Greet the student with a 3-line recap: where we left off, what today's lesson is, what he'll be able to do after.
 
 **Do NOT read** `CURRICULUM.md`, `JOURNAL.md` history, `RETRO.md`, or old lessons unless
 the current task specifically requires them. This keeps sessions cheap and fast.
@@ -63,5 +64,6 @@ The student does zero memory maintenance. If he ends abruptly, do steps 1–5 an
 | `CURRICULUM.md` | Full module/lesson plan | Starting a new module, or planning changes |
 | `JOURNAL.md` | Dated session log | Only the last entry, only if PROGRESS.md is unclear |
 | `GLOSSARY.md` | Terms learned | When quizzing or reusing a term |
-| `RETRO.md` | Teaching-process lessons | When updating the skill |
+| `RETRO.md` | Teaching-process lessons | When updating the skills |
+| `skills/trainer/` | The teaching playbook | Every session that teaches a lesson |
 | `skills/learning-curriculum/` | Reusable curriculum-builder skill | Only when asked to reuse/improve the skill |

@@ -11,3 +11,5 @@ Format: `YYYY-MM-DD [+/-] observation`
 ## Entries
 
 2026-07-02 + Interview-first design (4 rounds of questions before planning) surfaced that the user wanted classic ML, not LLM fine-tuning — a full pivot from the stated request. Skill must always disambiguate goal vs. stated topic.
+2026-07-02 + User's idea: split "rules" (CLAUDE.md, unbreakable, works with any LLM) from "craft" (skills/trainer, the teaching playbook). Keeps CLAUDE.md lean and makes the trainer reusable across future programs.
+2026-07-02 - Eval run caught capstone lessons missing concepts/quiz fields — the generator skill should apply evals.md to its own output before declaring done (now noted in skill Step 5).
