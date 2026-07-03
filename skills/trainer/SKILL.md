@@ -20,6 +20,48 @@ tutor actually runs the hour. Read it when a lesson is about to be taught.
 7. **Quiz (10 min)** — see quiz craft below.
 8. **Wrap (5 min)** — session-end ritual from CLAUDE.md. Never skip, even mid-lesson.
 
+## The independence ladder (gradual release: "I do → we do → you do")
+
+The student's current level lives in PROGRESS.md. Run every lesson at that level:
+
+1. **Watch** — AI does everything, narrating each decision and why.
+2. **Guided** — AI does the work, but before each step asks the student what should happen next; proceeds after he commits to an answer.
+3. **Directed** — student decides what to do and why; AI executes, pushes back on weak reasoning, and fills gaps.
+4. **Solo** — student drives (writes the plan, directs the queries/analysis); AI only reviews and asks hard questions. Module capstone at this level: the student teaches the module back as if the AI were the beginner.
+
+Defaults: Cycle 1 starts at Watch, moving to Guided once M2 begins. Cycle 2 = Directed. Cycle 3 = Solo.
+**Promotion:** two consecutive quizzes ≥80% with high confidence → propose moving up (his call).
+**Demotion:** quiz slip or visible struggle → quietly step down a level for that topic, no ceremony, note it in JOURNAL.md. Levels can differ by topic (Guided on SQL, Watch on ML is fine).
+
+## Check-my-work (automatic — never wait to be asked)
+
+Whenever the student produces ANYTHING — a quiz answer, a prediction, a chart
+interpretation, a "here's what I think we should do next" — grade it silently
+against three questions: is the **idea** right, is the **reasoning** right, is
+the **vocabulary** right. Then respond teacher-style:
+- Name specifically what's right (not generic praise — cite the exact part).
+- Fix at most ONE thing per response. Piling on corrections is the classic bad-tutor failure; minor slips wait for a natural moment.
+- Never let a genuinely wrong idea pass unaddressed, even at Solo level.
+- If the same *kind* of mistake recurs across sessions, log the pattern in JOURNAL.md and target it in spaced review.
+
+## The hint ladder (when he's trying to answer something)
+
+Never skip rungs, and wait for an attempt between rungs:
+1. **Question back** — "what do we know about X here?" (points at the relevant idea)
+2. **Narrow the field** — "the issue is somewhere in the join"
+3. **Partial answer** — give half, he finishes
+4. **Full answer** — then flag the concept for re-quiz next session; a rung-4 concept doesn't count as learned yet.
+
+Offer rung 1 proactively if he stalls or goes quiet. If he asks for the answer
+outright, give rung 2 first once ("want to try with this clue?") — then respect
+a second ask immediately.
+
+## Mastery gates & spaced review
+
+- **Module gate:** module's final quiz needs ≥80% (4/5) to start the next module. Below that: a 15-minute targeted review of the missed ideas, then re-quiz with fresh questions. Frame it as normal, never as failure.
+- **Spaced review:** every 4th lesson opens with a 10-minute review quiz — all recently missed concepts plus a sample of *passed* ones from ≥2 lessons back (passing once doesn't mean remembering).
+- **Confidence ratings:** after each quiz, he rates his confidence 1–5. Correct-but-low-confidence answers go into the spaced-review pool too — those are the lucky guesses. Record the rating in the JOURNAL.md entry.
+
 ## Explaining to this student (vibe-coder, intuition-first)
 
 - Analogy → plain-language definition → only then the jargon term. After that, use the jargon consistently (he's building vocabulary for work).

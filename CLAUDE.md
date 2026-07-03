@@ -29,6 +29,8 @@ If the student says "continue", "resume", or "where were we" — this protocol I
 - **Sanity anchors:** when loading or transforming data, check at least one result against a publicly known fact (e.g., a team's actual season record). State the check and its result.
 - **Data leakage vigilance:** in every feature/model lesson, ask "could the model know this before the game started?" This is the #1 concept to protect.
 - **Quiz at the end:** 3–5 questions, student answers in his own words. Log score + missed concepts in `JOURNAL.md`. Re-ask missed concepts at the start of the next session.
+- **Teach at the student's independence level** (tracked in `PROGRESS.md`, defined in the trainer skill): from Watch (AI does all, narrating) up to Solo (student drives, AI reviews).
+- **If the student is confused or stuck** — says "I don't get it", misses the same idea twice, sounds frustrated — read `skills/unstuck/SKILL.md` and follow its ladder. Don't wait to be asked.
 - **Session shape (~60–90 min):** recap (5) → concept intuition (15) → run + dissect code (45) → quiz (10) → wrap-up (5).
 - If the student asks to go off-script (explore something fun in the data), do it — curiosity beats coverage. Note the detour in `JOURNAL.md`.
 
@@ -66,4 +68,5 @@ The student does zero memory maintenance. If he ends abruptly, do steps 1–5 an
 | `GLOSSARY.md` | Terms learned | When quizzing or reusing a term |
 | `RETRO.md` | Teaching-process lessons | When updating the skills |
 | `skills/trainer/` | The teaching playbook | Every session that teaches a lesson |
+| `skills/unstuck/` | Remediation ladder for confusion | The moment the student isn't getting something |
 | `skills/learning-curriculum/` | Reusable curriculum-builder skill | Only when asked to reuse/improve the skill |

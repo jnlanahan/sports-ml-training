@@ -13,3 +13,4 @@ one-line reason for FAILs only.
 8. **Verify-before-teach** — CLAUDE.md forbids explaining unexecuted code/results and requires sanity anchors against known facts.
 9. **Zero learner maintenance** — the session-end ritual (progress, journal, glossary, retro, commit, push) is the AI's job, fully specified.
 10. **Feedback loop closed** — RETRO.md exists and CLAUDE.md/SKILL.md say how its entries flow back into this skill.
+11. **Teaching mechanics installed** — the generated program includes an independence ladder (with the current level tracked in PROGRESS.md), a hint ladder, automatic check-my-work, mastery gates with spaced review, and an unstuck/remediation protocol that triggers without being asked.

@@ -2,6 +2,7 @@
 
 **Cycle:** 1 — NFL
 **Current position:** Module 0, Lesson 1 (Databricks tour) — NOT STARTED
+**Independence level:** Watch (see trainer skill ladder; Cycle 1 default)
 **Current lesson file:** none yet (teacher creates `lessons/M0/L1/lesson.md` when the lesson begins)
 
 ## Where we left off

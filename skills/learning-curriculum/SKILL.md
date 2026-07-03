@@ -49,9 +49,12 @@ lessons/<module>/<lesson>/lesson.md   ← self-contained lesson writeups
 ```
 
 Plus topic-specific dirs (e.g., `notebooks/` for Databricks synced via Git folders),
-and **copy `skills/trainer/` into the new repo** (adapting the student profile and
-domain examples) — CLAUDE.md carries the unbreakable rules, the trainer skill
-carries the teaching craft (lesson arc, quiz style, verification procedure).
+and **copy `skills/trainer/` and `skills/unstuck/` into the new repo** (adapting the
+student profile and domain examples). Skills are per-project, never global:
+CLAUDE.md carries the unbreakable rules; the trainer skill carries the teaching
+craft (lesson arc, independence ladder, hint ladder, auto check-my-work, mastery
+gates, spaced review); the unstuck skill carries the confusion-remediation ladder.
+The generated PROGRESS.md must track the student's current independence level.
 
 ## Step 4 — Install the session protocol in CLAUDE.md
 
