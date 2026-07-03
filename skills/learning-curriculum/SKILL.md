@@ -25,7 +25,15 @@ at face value — probe for the *actual* goal; learners often name the wrong too
 
 Present recommendations with reasoning; let them redirect (e.g., topic ordering).
 
-## Step 2 — Design the curriculum
+## Step 2 — Research, then design the curriculum
+
+**Research first (never design from built-in memory):** before writing any module,
+verify via web search the current state of every load-bearing assumption — the
+learner's platform tier and its ACTUAL current capabilities (free tiers change
+often), the data sources (do they exist, are they still free, what's the newest
+data available), and the core tools' current names/APIs. Note verification dates
+in the curriculum. A curriculum built on stale platform knowledge fails at the
+first lesson.
 
 - **Pick a project vehicle**: a single concrete project the learner cares about; every lesson produces a piece of it. Abstract exercises don't survive 3-week gaps.
 - **Structure in cycles** (spiral learning): same pipeline repeated on new material, with the learner more independent each cycle. Fully specify Cycle 1 only; outline later cycles and detail them at cycle start using RETRO.md findings.
@@ -49,12 +57,14 @@ lessons/<module>/<lesson>/lesson.md   ← self-contained lesson writeups
 ```
 
 Plus topic-specific dirs (e.g., `notebooks/` for Databricks synced via Git folders),
-and **copy `skills/trainer/` and `skills/unstuck/` into the new repo** (adapting the
-student profile and domain examples). Skills are per-project, never global:
-CLAUDE.md carries the unbreakable rules; the trainer skill carries the teaching
-craft (lesson arc, independence ladder, hint ladder, auto check-my-work, mastery
-gates, spaced review); the unstuck skill carries the confusion-remediation ladder.
-The generated PROGRESS.md must track the student's current independence level.
+and **copy `skills/trainer/`, `skills/unstuck/`, and `skills/prep/` into the new
+repo** (adapting the student profile and domain examples). Skills are per-project,
+never global: CLAUDE.md carries the unbreakable rules; the trainer skill carries
+the teaching craft (lesson arc, independence ladder, hint ladder, auto
+check-my-work, mastery gates, spaced review); the unstuck skill carries the
+confusion-remediation ladder; the prep skill carries the research-before-teaching
+protocol (per-lesson prep.md cache). The generated PROGRESS.md must track the
+student's current independence level.
 
 ## Step 4 — Install the session protocol in CLAUDE.md
 

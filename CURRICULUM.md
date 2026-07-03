@@ -182,7 +182,7 @@ AI executes: at each step he says what should happen next before being told.
 Separate skill, deliberately NOT part of the sports pipeline:
 - B1: What fine-tuning actually is; when to fine-tune vs. prompt vs. RAG vs. classic ML (and why sports prediction was never a fine-tuning problem).
 - B2: Prepare a small training dataset (fun, low-stakes — e.g., teaching a small model a style or format).
-- B3: Run a fine-tune (small open model — Databricks Free Edition has no GPUs, so use a hosted service or provider fine-tuning API) and evaluate before/after.
+- B3: Run a fine-tune (small open model). Free Edition includes *limited* serverless GPU compute (capacity-dependent, verified 2026-07-02) — try it there first; fall back to a hosted service or provider fine-tuning API if quota-blocked.
 - B4 (optional): where fine-tuning fits in the Databricks ecosystem (conceptual tour).
 
 ---

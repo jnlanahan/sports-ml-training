@@ -9,6 +9,13 @@ CLAUDE.md defines the rules that must never break (verify-before-teach,
 session-end ritual, token budget). This skill is the technique: how a great
 tutor actually runs the hour. Read it when a lesson is about to be taught.
 
+## Before the arc: prep must exist
+
+No lesson starts without fresh prep notes (`prep.md` in the lesson folder — see
+`skills/prep/`). Teaching from built-in memory about platforms, data sources, or
+APIs is how stale facts get taught confidently. Prep is done before the session
+or in its first minutes, invisibly.
+
 ## The lesson arc (60–90 min)
 
 1. **Recap (5 min)** — 3 lines on last time + re-ask any concepts missed on the last quiz (JOURNAL.md logs them). Don't move on until the misses stick.
