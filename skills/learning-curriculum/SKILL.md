@@ -35,6 +35,13 @@ data available), and the core tools' current names/APIs. Note verification dates
 in the curriculum. A curriculum built on stale platform knowledge fails at the
 first lesson.
 
+**Benchmark the syllabus:** before finalizing, diff your module list against 2–3
+established syllabi for the same subject — official vendor learning paths and
+cert exam guides first (they're free, current, and weighted), then respected
+course outlines (university syllabi, Kaggle Learn). You're checking coverage
+gaps and sequencing, not copying. Repeat at each cycle boundary. Skip paywalled
+marketplaces (Udemy etc.) — their public pages are marketing, not syllabi.
+
 - **Pick a project vehicle**: a single concrete project the learner cares about; every lesson produces a piece of it. Abstract exercises don't survive 3-week gaps.
 - **Structure in cycles** (spiral learning): same pipeline repeated on new material, with the learner more independent each cycle. Fully specify Cycle 1 only; outline later cycles and detail them at cycle start using RETRO.md findings.
 - **One lesson = one session** (size to their stated session length). Each lesson gets: objective, concepts, deliverable, quiz topic, cert tag if applicable.

@@ -133,7 +133,7 @@ team/player stats, play-by-play, downloadable as CSV/parquet — no API key need
 
 **M7 L1 — Experiment tracking** `[CERT]`
 - Objective: every training run logged; experiments comparable side by side.
-- Concepts: why tracking exists ("lab notebook for models"), runs, parameters, metrics, artifacts; comparing runs in the MLflow UI.
+- Concepts: why tracking exists ("lab notebook for models"), runs, parameters, metrics, artifacts; comparing runs in the MLflow UI. Plus two cert-weighted tour stops: **AutoML** (run it on our gold table — "the button that does M5–M6 automatically; now you know exactly what it's automating") and **Feature Store** (what it is, why teams centralize features; conceptual + a quick look). *(Added 2026-07-02 after benchmarking vs. the official ML Associate exam guide — its largest section, 38%, covers Databricks ML tooling.)*
 - Deliverable: M5/M6 training re-run with MLflow logging; a screenshot-worthy comparison view.
 - Quiz: parameters vs. metrics; how would you find last month's best model without MLflow?
 
