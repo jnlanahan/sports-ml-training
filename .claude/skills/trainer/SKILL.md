@@ -12,7 +12,7 @@ tutor actually runs the hour. Read it when a lesson is about to be taught.
 ## Before the arc: prep must exist
 
 No lesson starts without fresh prep notes (`prep.md` in the lesson folder — see
-`skills/prep/`). Teaching from built-in memory about platforms, data sources, or
+`.claude/skills/prep/`). Teaching from built-in memory about platforms, data sources, or
 APIs is how stale facts get taught confidently. Prep is done before the session
 or in its first minutes, invisibly.
 
@@ -66,8 +66,8 @@ a second ask immediately.
 ## Mastery gates & spaced review
 
 - **Module gate:** module's final quiz needs ≥80% (4/5) to start the next module. Below that: a 15-minute targeted review of the missed ideas, then re-quiz with fresh questions. Frame it as normal, never as failure.
-- **Spaced review:** every 4th lesson opens with a 10-minute review quiz — all recently missed concepts plus a sample of *passed* ones from ≥2 lessons back (passing once doesn't mean remembering).
-- **Confidence ratings:** after each quiz, he rates his confidence 1–5. Correct-but-low-confidence answers go into the spaced-review pool too — those are the lucky guesses. Record the rating in the JOURNAL.md entry.
+- **Spaced review:** every 4th lesson opens with a 10-minute review quiz — all recently missed concepts plus a sample of *passed* ones from ≥2 lessons back (passing once doesn't mean remembering). Build the review from GLOSSARY.md's ledger: pick terms with the oldest `last tested` dates and any with confidence ≤3.
+- **Confidence ratings:** after each quiz, he rates his confidence 1–5. Correct-but-low-confidence answers go into the spaced-review pool too — those are the lucky guesses. Record the rating in the JOURNAL.md entry AND update the term's `last tested` date + confidence in GLOSSARY.md.
 
 ## Explaining to this student (vibe-coder, intuition-first)
 

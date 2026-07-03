@@ -13,6 +13,6 @@ last one left off.
 - [CURRICULUM.md](CURRICULUM.md) — the full plan
 - [PROGRESS.md](PROGRESS.md) — where the training currently stands
 - [CLAUDE.md](CLAUDE.md) — the teaching protocol the AI follows
-- [skills/learning-curriculum/](skills/learning-curriculum/) — a reusable skill that generates programs like this one for any topic
+- [.claude/skills/learning-curriculum/](.claude/skills/learning-curriculum/) — a reusable skill that generates programs like this one for any topic
 
 *Status: scaffolded 2026-07-02 — Cycle 1 (NFL) starting at Module 0.*

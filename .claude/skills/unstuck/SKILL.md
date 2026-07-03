@@ -28,4 +28,4 @@ breaks and rebuild from there — never to repeat the same explanation louder.
 
 - JOURNAL.md: which concept, which rung finally worked.
 - PROGRESS.md: if parked, name the parked concept in "where we left off" so next session re-opens it.
-- `skills/trainer/memory.md`: if a pattern emerges ("concrete numeric examples work; car analogies don't"), log it — future sessions should start with what works.
+- `.claude/skills/trainer/memory.md`: if a pattern emerges ("concrete numeric examples work; car analogies don't"), log it — future sessions should start with what works.

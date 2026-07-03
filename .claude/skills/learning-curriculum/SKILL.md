@@ -63,10 +63,16 @@ RETRO.md       ← one-liners on the teaching PROCESS (feeds back into this skil
 lessons/<module>/<lesson>/lesson.md   ← self-contained lesson writeups
 ```
 
+Also create `AGENTS.md` as a one-line pointer to CLAUDE.md (non-Claude tools like
+Cursor and Gemini CLI auto-read AGENTS.md — this makes the program genuinely
+LLM-portable).
+
 Plus topic-specific dirs (e.g., `notebooks/` for Databricks synced via Git folders),
-and **copy `skills/trainer/`, `skills/unstuck/`, and `skills/prep/` into the new
-repo** (adapting the student profile and domain examples). Skills are per-project,
-never global: CLAUDE.md carries the unbreakable rules; the trainer skill carries
+and **copy `.claude/skills/trainer/`, `.claude/skills/unstuck/`, and
+`.claude/skills/prep/` into the new repo at the same paths** (adapting the student
+profile and domain examples) — `.claude/skills/` is where Claude Code auto-registers
+project skills, so unstuck/prep can trigger without being named. Skills are
+per-project, never global: CLAUDE.md carries the unbreakable rules; the trainer skill carries
 the teaching craft (lesson arc, independence ladder, hint ladder, auto
 check-my-work, mastery gates, spaced review); the unstuck skill carries the
 confusion-remediation ladder; the prep skill carries the research-before-teaching
@@ -81,6 +87,8 @@ The generated CLAUDE.md must encode, adapted to this learner:
 - **Verify-before-teach**: never explain unexecuted code/results; include sanity anchors against known real-world facts.
 - **Quiz loop**: end-of-lesson quiz, log misses, re-ask next session.
 - **Session-end ritual**: update PROGRESS (overwrite, ≤30 lines) → append JOURNAL → GLOSSARY → RETRO → commit + push. Learner does zero memory maintenance.
+- **Checkpoint commits**: commit at natural mid-session moments (prep done, code ran, quiz graded) so a crashed session never loses more than minutes.
+- **Glossary as spaced-review ledger**: each term carries `last tested` + confidence, so review quizzes can be built from data, not vibes.
 - **Housekeeping**: journal compaction rule, self-contained lessons, curriculum change log.
 
 ## Step 5 — Verify and hand off

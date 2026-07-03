@@ -8,8 +8,8 @@ Databricks, classic ML, and data engineering by building sports prediction model
 
 1. Read `PROGRESS.md` (short — it tells you exactly where we are and what's next).
 2. Read ONLY the current lesson file it points to (if one is in progress).
-3. If this session will teach a lesson, read `skills/trainer/SKILL.md` — the teaching playbook (lesson arc, quiz craft, verification procedure). This file has the rules; that one has the craft.
-4. If the lesson has no fresh prep notes (`lessons/<module>/<lesson>/prep.md`, ≤30 days old), run `skills/prep/SKILL.md` first — never teach platform/data facts from built-in memory alone.
+3. If this session will teach a lesson, read `.claude/skills/trainer/SKILL.md` — the teaching playbook (lesson arc, quiz craft, verification procedure). This file has the rules; that one has the craft.
+4. If the lesson has no fresh prep notes (`lessons/<module>/<lesson>/prep.md`, ≤30 days old), run `.claude/skills/prep/SKILL.md` first — never teach platform/data facts from built-in memory alone.
 5. Greet the student with a 3-line recap: where we left off, what today's lesson is, what he'll be able to do after.
 
 **Do NOT read** `CURRICULUM.md`, `JOURNAL.md` history, `RETRO.md`, or old lessons unless
@@ -31,7 +31,7 @@ If the student says "continue", "resume", or "where were we" — this protocol I
 - **Data leakage vigilance:** in every feature/model lesson, ask "could the model know this before the game started?" This is the #1 concept to protect.
 - **Quiz at the end:** 3–5 questions, student answers in his own words. Log score + missed concepts in `JOURNAL.md`. Re-ask missed concepts at the start of the next session.
 - **Teach at the student's independence level** (tracked in `PROGRESS.md`, defined in the trainer skill): from Watch (AI does all, narrating) up to Solo (student drives, AI reviews).
-- **If the student is confused or stuck** — says "I don't get it", misses the same idea twice, sounds frustrated — read `skills/unstuck/SKILL.md` and follow its ladder. Don't wait to be asked.
+- **If the student is confused or stuck** — says "I don't get it", misses the same idea twice, sounds frustrated — read `.claude/skills/unstuck/SKILL.md` and follow its ladder. Don't wait to be asked.
 - **Session shape (~60–90 min):** recap (5) → concept intuition (15) → run + dissect code (45) → quiz (10) → wrap-up (5).
 - If the student asks to go off-script (explore something fun in the data), do it — curiosity beats coverage. Note the detour in `JOURNAL.md`.
 
@@ -42,11 +42,19 @@ If the student says "continue", "resume", or "where were we" — this protocol I
 - Module 0 tests whether the Databricks CLI + token works from this machine; `PROGRESS.md` records the outcome. If CLI works, you may run/verify notebooks directly.
 - Keep the student clicking in the Databricks UI — learning the platform is a stated goal. Tell him where to click; don't do everything via CLI even if you can.
 
+## Checkpoint commits (crash insurance)
+
+Don't wait for session end to commit: also commit at natural mid-session
+checkpoints — after prep completes, after a notebook runs successfully, after a
+quiz is graded (`git add -A; git commit -m "checkpoint: <what>"`). A crashed or
+interrupted session must never lose more than a few minutes of memory. Push at
+session end (checkpoints may stay local until then).
+
 ## Session end (never skip, even if the session ends early)
 
 1. Update `PROGRESS.md`: current position, 3-line "where we left off", exact next action. **Keep it under 30 lines total** — overwrite, don't append.
 2. Append ~5 lines to `JOURNAL.md` (date, what was covered, quiz score, missed concepts, detours).
-3. Add any new terms to `GLOSSARY.md` (one line each, in plain language the student confirmed he understands).
+3. Update `GLOSSARY.md`: add new terms (one line each, in plain language the student confirmed he understands) and refresh `last tested` + confidence on any term quizzed today — the glossary is the spaced-review ledger.
 4. If something about the teaching process worked well or badly, append one line to `RETRO.md`.
 5. Commit everything and push: `git add -A; git commit -m "Session: <module>-<lesson> <short summary>"; git push`.
 
@@ -58,6 +66,7 @@ The student does zero memory maintenance. If he ends abruptly, do steps 1–5 an
 - Lesson files live in `lessons/<module>/<lesson>/lesson.md` and must be self-contained (restate needed context; never require reading prior lessons).
 - Every lesson gets its notebook in `notebooks/` named `<module>_<lesson>_<topic>.py` (Databricks source format).
 - Curriculum changes (reordering, adding lessons) go in `CURRICULUM.md` AND get a one-line note in `PROGRESS.md`.
+- Non-Claude tools: `AGENTS.md` is just a pointer here — this file is the single source of truth for any LLM.
 
 ## File map (read on demand only)
 
@@ -66,9 +75,9 @@ The student does zero memory maintenance. If he ends abruptly, do steps 1–5 an
 | `PROGRESS.md` | Where we are + next action | Every session start |
 | `CURRICULUM.md` | Full module/lesson plan | Starting a new module, or planning changes |
 | `JOURNAL.md` | Dated session log | Only the last entry, only if PROGRESS.md is unclear |
-| `GLOSSARY.md` | Terms learned | When quizzing or reusing a term |
+| `GLOSSARY.md` | Terms learned + spaced-review ledger | When quizzing, reusing a term, or building a review |
 | `RETRO.md` | Teaching-process lessons | When updating the skills |
-| `skills/trainer/` | The teaching playbook | Every session that teaches a lesson |
-| `skills/unstuck/` | Remediation ladder for confusion | The moment the student isn't getting something |
-| `skills/prep/` | Research-before-teaching protocol | Before any lesson lacking fresh prep notes |
-| `skills/learning-curriculum/` | Reusable curriculum-builder skill | Only when asked to reuse/improve the skill |
+| `.claude/skills/trainer/` | The teaching playbook | Every session that teaches a lesson |
+| `.claude/skills/unstuck/` | Remediation ladder for confusion | The moment the student isn't getting something |
+| `.claude/skills/prep/` | Research-before-teaching protocol | Before any lesson lacking fresh prep notes |
+| `.claude/skills/learning-curriculum/` | Reusable curriculum-builder skill | Only when asked to reuse/improve the skill |
